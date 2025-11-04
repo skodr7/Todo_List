@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/skodr7/Todo_List.git/static/css/main.6cd7086a.css",
+    "main.js": "/skodr7/Todo_List.git/static/js/main.c281ba92.js",
+    "static/js/453.13e4864a.chunk.js": "/skodr7/Todo_List.git/static/js/453.13e4864a.chunk.js",
+    "static/media/Alexandria-Bold.ttf": "/skodr7/Todo_List.git/static/media/Alexandria-Bold.8878b185c34db1a7beeb.ttf",
+    "static/media/Alexandria-Black.ttf": "/skodr7/Todo_List.git/static/media/Alexandria-Black.2fe1db78e80d0fc37717.ttf",
+    "static/media/Alexandria-Light.ttf": "/skodr7/Todo_List.git/static/media/Alexandria-Light.a1e8308c65911d9c0144.ttf",
+    "static/media/Alexandria-Regular.ttf": "/skodr7/Todo_List.git/static/media/Alexandria-Regular.0ba62e8e821928571872.ttf",
+    "index.html": "/skodr7/Todo_List.git/index.html",
+    "main.6cd7086a.css.map": "/skodr7/Todo_List.git/static/css/main.6cd7086a.css.map",
+    "main.c281ba92.js.map": "/skodr7/Todo_List.git/static/js/main.c281ba92.js.map",
+    "453.13e4864a.chunk.js.map": "/skodr7/Todo_List.git/static/js/453.13e4864a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6cd7086a.css",
+    "static/js/main.c281ba92.js"
+  ]
+}
